@@ -114,6 +114,8 @@ the columns `index,date,close` (dates as YYYY-MM-DD):
   `notebooks/NGRC_stock_80_20_prediction.ipynb`.
 - `data/sp500_2000_2017.csv`: daily closes from January 2000 to July 2017, index name `S&P500`. Used by `tutorial/stock_prices.py`.
 
+Our prices were obtained from Yahoo Finance (https://finance.yahoo.com).
+
 The errors computed from our files are in `results/finance.json`, `results/persistence.json` and `results/stock_prices.json`.
 The figures of the main text can be drawn from them. The price figures of the tutorial need the price files. Nothing here is
 investment advice.
