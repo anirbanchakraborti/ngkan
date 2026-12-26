@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "ngkan: NGRC, KARC and Kolmogorov-Arnold networks for forecasting dynamical systems"
+type: software
+version: 1.0.0
+authors:
+  - given-names: "Himanshu"
+    family-names: "Shekhar"
+  - given-names: "Ram Pravesh"
+    family-names: "Yadav"
+  - name: "Sharukh"
+  - given-names: "Hirdesh K."
+    family-names: "Pharasi"
+  - given-names: "R. K. Brojen"
+    family-names: "Singh"
+  - given-names: "Anirban"
+    family-names: "Chakraborti"
+    email: "anirban@jnu.ac.in"
+license: MIT
+repository-code: "https://github.com/anirbanchakraborti/ngkan"
+preferred-citation:
+  type: article
+  title: "Next-generation reservoir computing and Kolmogorov-Arnold networks for forecasting dynamical systems: A review with new numerical comparisons"
+  authors:
+    - given-names: "Himanshu"
+      family-names: "Shekhar"
+    - given-names: "Ram Pravesh"
+      family-names: "Yadav"
+    - name: "Sharukh"
+    - given-names: "Hirdesh K."
+      family-names: "Pharasi"
+    - given-names: "R. K. Brojen"
+      family-names: "Singh"
+    - given-names: "Anirban"
+      family-names: "Chakraborti"
+  year: 2026
+  journal: "arXiv preprint"
