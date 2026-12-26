@@ -14,3 +14,4 @@ dist/
 /tutorial/data/*.csv
 /figures/
 .DS_Store
+/data/*.pkl

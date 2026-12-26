@@ -60,7 +60,7 @@ whose figures are made by [`tutorial/`](tutorial).
 | `experiments/` | one script per experiment of the article (table below) |
 | `results/` | the numbers behind every table and figure, as JSON |
 | `make_figures.py` | draws all data figures of the main text from `results/` |
-| `tutorial/` | eight methods on five models: figures of the tutorial appendix |
+| `tutorial/` | eight methods on five models, twelve methods on stock prices: figures of the tutorial appendix |
 | `notebooks/` | the notebooks on which the tutorial is based (without outputs) |
 | `data/` | place for the stock prices (not included, see below) |
 | `tests/` | ten tests: derivatives, closed loop against direct evaluation, cost formula, Lyapunov exponents |
@@ -86,6 +86,7 @@ whose figures are made by [`tutorial/`](tutorial).
 python experiments/01_benchmark_scalar.py lorenz_x
 python make_figures.py figures                    # all figures; add names to draw some of them
 python tutorial/run.py && python tutorial/figures.py
+python tutorial/stock_prices.py                   # stock prices with all methods, 5 min; needs the two price files
 ```
 
 Two hints on speed. Several scripts at once run fastest with one thread each
@@ -105,10 +106,17 @@ time, and medians may change in the last digit shown.
 
 ## Data
 
-The stock-index script needs `data/index_prices.csv`, which is not included because we cannot redistribute the prices. Supply your
-own file with the columns `index,date,close` (dates as YYYY-MM-DD), daily closes from the end of 2009 to the end of 2018, and the index names
-`S&P500`, `NYSE`, `DJI`, `NASDAQ`, `FTSE`, `N225`, `SSE`. The results computed from our file are in `results/finance.json` and
-`results/persistence.json`, so all figures can be drawn without it. Nothing here is investment advice.
+The stock-index scripts need two files that are not included, because we cannot redistribute the prices. Supply your own, both with
+the columns `index,date,close` (dates as YYYY-MM-DD):
+
+- `data/index_prices.csv`: daily closes from the end of 2009 to the end of 2018, index names `S&P500`, `NYSE`, `DJI`, `NASDAQ`,
+  `FTSE`, `N225`, `SSE`. Used by `experiments/05_financial_indices.py`, `tutorial/stock_prices.py` and
+  `notebooks/NGRC_stock_80_20_prediction.ipynb`.
+- `data/sp500_2000_2017.csv`: daily closes from January 2000 to July 2017, index name `S&P500`. Used by `tutorial/stock_prices.py`.
+
+The errors computed from our files are in `results/finance.json`, `results/persistence.json` and `results/stock_prices.json`.
+The figures of the main text can be drawn from them. The price figures of the tutorial need the price files. Nothing here is
+investment advice.
 
 ## Cite
 

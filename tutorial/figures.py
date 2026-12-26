@@ -1,6 +1,6 @@
 """Tutorial figures (Appendix D of the article).   usage: python figures.py [output folder] [figure ...]
 
-Figures S1-S3 explain the steps on the smallest possible examples.  Figures S4-S10 show eight methods on five models;
+Figures t1-t3 explain the steps on the smallest possible examples.  Figures t4-t10 show eight methods on five models;
 they need results.pkl.gz, which run.py computes with the functions of the two notebooks."""
 import os, sys, pickle, gzip
 import numpy as np
